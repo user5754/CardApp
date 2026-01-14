@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardApp", "CardApp\CardApp.csproj", "{F300D099-B5A6-4B4E-BA45-16F256A52E7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardApp.Tests", "CardApp.Tests\CardApp.Tests.csproj", "{EE84823F-A186-45DF-B34D-D18DF67BAFAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F300D099-B5A6-4B4E-BA45-16F256A52E7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F300D099-B5A6-4B4E-BA45-16F256A52E7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F300D099-B5A6-4B4E-BA45-16F256A52E7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F300D099-B5A6-4B4E-BA45-16F256A52E7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE84823F-A186-45DF-B34D-D18DF67BAFAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE84823F-A186-45DF-B34D-D18DF67BAFAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE84823F-A186-45DF-B34D-D18DF67BAFAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE84823F-A186-45DF-B34D-D18DF67BAFAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
